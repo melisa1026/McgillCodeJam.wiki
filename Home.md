@@ -1,0 +1,3 @@
+# Welcome to the McgillCodeJam wiki, this is our project!
+
+More to come soon...
